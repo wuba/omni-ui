@@ -21,6 +21,7 @@ export default defineConfig({
           items: [
             { text: "介绍", link: "/document/introduce" },
             { text: "快速开始", link: "/document/quickstart" },
+            { text: "主题定制", link: "/document/theme" },
             { text: "FAQ", link: "/document/faq" },
             { text: "Changelog", link: "/document/changelog" },
           ],

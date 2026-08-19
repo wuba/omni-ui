@@ -28,7 +28,7 @@ hero:
     <img src="./image/ic_theme.png" alt="案例2" width="80" height="80">
     <h3>主题定制</h3>
     <p>可配置主题色、字体、间距、圆角等通用属性，满足多样化视觉需求。</p>
-    <a href="/omni-ui/components/view/tag" target="_blank">了解更多</a>
+    <a href="/omni-ui/document/theme" target="_blank">了解更多</a>
   </div>
   <div class="case-item">
     <img src="./image/ic_apps.png" alt="案例3" width="80" height="80">
